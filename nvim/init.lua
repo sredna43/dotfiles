@@ -73,7 +73,7 @@ vim.filetype.add({
 
 require("nvim-treesitter").install(treesitter_languages)
 vim.api.nvim_create_autocmd("FileType", {
-  pattern = { "rust", "javascript", "kotlin", "java", "lua", "go", "http", "jsx", "typescript", "tsx", "gd", "godot", "yaml" },
+  pattern = { "rust", "javascript", "kotlin", "java", "lua", "go", "http", "jsx", "typescript", "tsx", "gd", "godot", "yaml", "AgenticChat" },
   callback = function()
     vim.treesitter.start()
   end,

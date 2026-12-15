@@ -265,41 +265,34 @@ vim.keymap.set({ "n", "v" }, "<leader>o<Esc>", function()
 	require("agentic").stop_generation()
 end, { desc = "[A]gent Stop Generation" })
 
-vim.keymap.set({ "n", "x" }, "<leader>oo", function()
-	require("opencode").select()
-end, { desc = "[O]pencode [S]ession Select" })
-
-vim.keymap.set("n", "<leader>ot", function()
-	require("opencode").toggle()
-end, { desc = "[O]pencode [T]oggle" })
-
-vim.keymap.set("n", "<leader>on", function()
-	require("opencode").command("session.new")
-end, { desc = "[O]pencode [N]ew Session" })
-
-vim.keymap.set({ "n", "x" }, "<leader>or", function()
-	return require("opencode").operator("@this: ")
-end, { desc = "[O]pencode Add [R]ange", expr = true })
-
-vim.keymap.set({ "n", "x" }, "<leader>oR", function()
-	return require("opencode").ask("@this: ")
-end, { desc = "[O]pencode Add [R]ange", expr = true })
-
-vim.keymap.set("n", "<leader>ol", function()
-	return require("opencode").operator("@this: ") .. "_"
-end, { desc = "[O]pencode Add [L]ine", expr = true })
-
-vim.keymap.set("n", "<leader>ou", function()
-	require("opencode").command("session.half.page.up")
-end, { desc = "Scroll [O]pencode [U]p" })
-
-vim.keymap.set("n", "<leader>od", function()
-	require("opencode").command("session.half.page.down")
-end, { desc = "Scroll [O]pencode [D]own" })
-
-vim.keymap.set("n", "<leader>oc", function()
-	require("opencode").command("agent.cycle")
-end, { desc = "[O]pencode Agent [C]ycle" })
+-- opencode
+-- vim.keymap.set({ "n", "x" }, "<leader>oo", function()
+-- 	require("opencode").select()
+-- end, { desc = "[O]pencode [S]ession Select" })
+-- vim.keymap.set("n", "<leader>ot", function()
+-- 	require("opencode").toggle()
+-- end, { desc = "[O]pencode [T]oggle" })
+-- vim.keymap.set("n", "<leader>on", function()
+-- 	require("opencode").command("session.new")
+-- end, { desc = "[O]pencode [N]ew Session" })
+-- vim.keymap.set({ "n", "x" }, "<leader>or", function()
+-- 	return require("opencode").operator("@this: ")
+-- end, { desc = "[O]pencode Add [R]ange", expr = true })
+-- vim.keymap.set({ "n", "x" }, "<leader>oR", function()
+-- 	return require("opencode").ask("@this: ")
+-- end, { desc = "[O]pencode Add [R]ange", expr = true })
+-- vim.keymap.set("n", "<leader>ol", function()
+-- 	return require("opencode").operator("@this: ") .. "_"
+-- end, { desc = "[O]pencode Add [L]ine", expr = true })
+-- vim.keymap.set("n", "<leader>ou", function()
+-- 	require("opencode").command("session.half.page.up")
+-- end, { desc = "Scroll [O]pencode [U]p" })
+-- vim.keymap.set("n", "<leader>od", function()
+-- 	require("opencode").command("session.half.page.down")
+-- end, { desc = "Scroll [O]pencode [D]own" })
+-- vim.keymap.set("n", "<leader>oc", function()
+-- 	require("opencode").command("agent.cycle")
+-- end, { desc = "[O]pencode Agent [C]ycle" })
 
 -- Toggle Line Wrapping
 vim.keymap.set("n", "<leader>cw", function()

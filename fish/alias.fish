@@ -2,6 +2,7 @@
 alias nc='nvim ~/.config/fish/'
 alias ec=nc
 alias rc='source ~/.config/fish/config.fish'
+alias sc='rc'
 
 # neovi(m/de)
 alias n=nvim
@@ -22,3 +23,9 @@ alias la='ls -la'
 
 # easy install
 abbr -a i sudo pacman -S
+
+# mise
+alias mi='mise install'
+alias nri='mi; npm install'
+alias nrs='mi; npm run start'
+alias nrt='mi; npm run test'
